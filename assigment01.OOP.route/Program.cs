@@ -13,6 +13,18 @@ class Program
 
 
         #endregion
+
+        #region q2
+//Consider the following class:
+// a) Identify at least three problems with this design from an encapsulation perspective.
+// b) How can private fields and public properties improve this design?
+        
+
+//1. no Data Validation (Invalid States): Since all fields are public, external code can assign illogical or invalid values directly (e.g., Weight = -5; or DeliveryFee = -100;), corrupting the object's state.
+// 2. Tight Coupling / High Maintenance Cost: External classes depend directly on the internal field names and types. Changing a field's type or renaming it later will break every piece of code that accesses it.
+// 3. Lack of Access Control: There is no way to restrict read or write permissions (for example, making DeliveryFee read-only from the outside so only internal class methods can calculate and update it).
+
+        #endregion
         
         
     }
